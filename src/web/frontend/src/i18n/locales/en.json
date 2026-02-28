@@ -1,0 +1,120 @@
+{
+  "nav": {
+    "home": "Home",
+    "inspirations": "Inspirations",
+    "articles": "Articles"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "delete": "Delete",
+    "edit": "Edit",
+    "save": "Save",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "all": "All",
+    "actions": "Actions",
+    "noData": "No data available",
+    "language": "Language"
+  },
+  "home": {
+    "title": "BoPai AI Content Workflow",
+    "subtitle": "AI-assisted content creation system",
+    "description": "Transform your ideas into high-quality articles with BoPai AI assistance",
+    "getStarted": "Get Started",
+    "features": {
+      "title": "Features",
+      "inspiration": {
+        "title": "Inspiration Management",
+        "description": "Capture and organize your content ideas"
+      },
+      "generation": {
+        "title": "AI Generation",
+        "description": "Generate outlines and content with AI"
+      },
+      "realtime": {
+        "title": "Real-time Updates",
+        "description": "Watch your content being created in real-time"
+      }
+    }
+  },
+  "inspirations": {
+    "title": "Inspirations",
+    "create": "Create Inspiration",
+    "edit": "Edit Inspiration",
+    "delete": "Delete Inspiration",
+    "deleteConfirm": "Are you sure you want to delete this inspiration?",
+    "deleteMessage": "This action cannot be undone",
+    "content": "Content",
+    "contentPlaceholder": "Enter your inspiration content...",
+    "tags": "Tags",
+    "tagsPlaceholder": "Add tags (comma separated)",
+    "createdAt": "Created",
+    "noInspirations": "No inspirations yet. Create your first one!",
+    "generateArticle": "Generate Article",
+    "generating": "Generating...",
+    "filterByTag": "Filter by tag"
+  },
+  "articles": {
+    "title": "Articles",
+    "create": "Create Article",
+    "edit": "Edit Article",
+    "delete": "Delete Article",
+    "deleteConfirm": "Are you sure you want to delete this article?",
+    "deleteMessage": "This action cannot be undone",
+    "viewDetails": "View Details",
+    "articleTitle": "Title",
+    "titlePlaceholder": "Enter article title...",
+    "outline": "Outline",
+    "content": "Content",
+    "tags": "Tags",
+    "tagsPlaceholder": "Add tags (comma separated)",
+    "status": "Status",
+    "createdAt": "Created",
+    "updatedAt": "Updated",
+    "noArticles": "No articles yet. Generate one from an inspiration!",
+    "filterByTag": "Filter by tag",
+    "filterByStatus": "Filter by status",
+    "statuses": {
+      "draft": "Draft",
+      "outline": "Outline",
+      "content": "Content",
+      "optimized": "Optimized",
+      "completed": "Completed"
+    },
+    "generateOutline": "Generate Outline",
+    "generateContent": "Generate Content",
+    "optimizeContent": "Optimize Content",
+    "export": "Export",
+    "sections": "Sections",
+    "noSections": "No sections yet",
+    "sectionTitle": "Section Title",
+    "subsectionTitle": "Subsection Title",
+    "sectionContent": "Section Content",
+    "addSection": "Add Section",
+    "addSubsection": "Add Subsection",
+    "removeSection": "Remove Section",
+    "removeSubsection": "Remove Subsection"
+  },
+  "progress": {
+    "generating": "Generating...",
+    "generatingOutline": "Generating outline...",
+    "generatingContent": "Generating content...",
+    "optimizingContent": "Optimizing content...",
+    "completed": "Completed!",
+    "failed": "Failed",
+    "section": "Section {current} of {total}"
+  },
+  "errors": {
+    "generic": "An error occurred. Please try again.",
+    "network": "Network error. Please check your connection.",
+    "notFound": "Resource not found.",
+    "validation": "Validation error. Please check your input.",
+    "apiKey": "API key not configured. Please add your API key in Settings.",
+    "retry": "Retry"
+  }
+}
